@@ -21,7 +21,12 @@
       "Bash(curl:*)",
       "Bash(docker compose:*)",
       "Bash(./test-final-integration.sh:*)",
-      "Bash(mv:*)"
+      "Bash(mv:*)",
+      "Bash(gh issue:*)",
+      "Bash(gh label:*)",
+      "Bash(gh pr:*)",
+      "Bash(git log:*)",
+      "Bash(git stash:*)"
     ]
   },
   "enableAllProjectMcpServers": false
