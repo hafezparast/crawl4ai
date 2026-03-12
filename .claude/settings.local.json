@@ -21,7 +21,24 @@
       "Bash(curl:*)",
       "Bash(docker compose:*)",
       "Bash(./test-final-integration.sh:*)",
-      "Bash(mv:*)"
+      "Bash(mv:*)",
+      "Bash(git pull:*)",
+      "Bash(ls -la /Users/maysamhafezparast/vscode/crawl4ai/tests/test_source* 2>/dev/null || echo \"No test_source files found\")",
+      "Bash(git diff:*)",
+      "Bash(find /Users/maysamhafezparast/vscode/crawl4ai/crawl4ai /Users/maysamhafezparast/vscode/crawl4ai/tests -type f \\\\\\( -name \"*.py\" -o -name \"*.md\" \\\\\\) 2>/dev/null | xargs grep \"1691\" 2>/dev/null)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(docker version:*)",
+      "Bash(find /Users/maysamhafezparast/vscode/crawl4ai -name \"*.md\" -type f -exec grep -l \"1516\\\\|/md.*error\\\\|md.*endpoint\" {} \\\\; 2>/dev/null | head -10)",
+      "Bash(apt-cache policy:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(git log:*)",
+      "Bash(find /Users/maysamhafezparast/vscode/crawl4ai -type f \\\\\\( -name \"*mcp*\" -o -name \"*.mcp*\" \\\\\\) 2>/dev/null | head -20)",
+      "Bash(pip3 install:*)",
+      "Bash(ls -la /Users/maysamhafezparast/vscode/crawl4ai/deploy/docker/*.py | grep -E \"\\(webhook|hook_manager|schemas|crawler_pool\\)\")",
+      "Bash(git status:*)"
     ]
   },
   "enableAllProjectMcpServers": false
